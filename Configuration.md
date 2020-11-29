@@ -29,6 +29,27 @@ For example, compile `a.less` to `a.css`:
 ]
 ```
 
+`src` can be array of strings, for example, compile all `*.less` under folder `b` and folder `c`. Output to `out` folder:
+```
+[
+    {
+        "src": [ "a/**/*.less", "b/**/*.less" ],
+        "output": "out/"
+    }
+]
+```
+
+If you want to combine all source files into one file, you can set `output` as a single file. For example:
+```
+[
+    {
+        "src": [ "a/**/*.less", "b/**/*.less" ],
+        "output": "out/overall.css"
+    }
+]
+```
+It will compile all `*.less` files under folder `a` and folder `b`. Results will be combined and write to `out/overall.css`.
+
 **Note**:
 1. Configuration file is not required. If it is not existed, all supported files (*.less/*.sass/*.scss) will be processed. Use `-r` if you want to process recursively.
 1. If configuration file is existed, `-r` option will be ignored.
