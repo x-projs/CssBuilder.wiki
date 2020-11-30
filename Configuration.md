@@ -50,6 +50,17 @@ If you want to combine all source files into one file, you can set `output` as a
 ```
 It will compile all `*.less` files under folder `a` and folder `b`. Results will be combined and write to `out/overall.css`.
 
+If you want to generate compressed css file, you can set `minify` to `true`. For example:
+```
+[
+    {
+        "src": "a.less",
+        "output": "a.css",
+        "minify": true
+    }
+]
+```
+
 **Note**:
 1. Configuration file is not required. If it is not existed, all supported files (*.less/*.sass/*.scss) will be processed. Use `-r` if you want to process recursively.
 1. If configuration file is existed, `-r` option will be ignored.
